@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Location Tracker</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>My Location Tracker</h1>
+    <p>This app tracks your location only with your consent. Your data is not stored or shared.</p>
+    <label>
+        <input type="checkbox" id="consentCheckbox"> I agree to share my location for tracking.
+    </label>
+    <br><br>
+    <button id="trackBtn" disabled>Start Tracking</button>
+    <button id="stopBtn" style="display: none;">Stop Tracking</button>
+    <div id="locationInfo"></div>
+    <div id="map" style="height: 400px; width: 100%; display: none;"></div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
